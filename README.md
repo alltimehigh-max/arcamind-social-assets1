@@ -1,0 +1,1 @@
+# arcamind-social-assets1
